@@ -1,0 +1,51 @@
+Student_ID,Name,Branch,Section,Average_Marks,Subjects_Passed,Subjects_Failed,Absent_Count,Average_Attendance,Overall_Result,Rank,Attendance_Status
+101,Student_101,CSE,CSE-26,83.0,5,0,0,67.5,Pass,1,Low
+102,Student_102,CSE,CSE-26,83.0,5,0,0,67.0,Pass,1,Low
+103,Student_103,CSE,CSE-26,81.5,4,0,1,55.0,Pass,4,Low
+104,Student_104,CSE,CSE-26,65.8,4,1,0,76.0,Needs Review,22,OK
+105,Student_105,CSE,CSE-26,66.6,4,1,0,55.0,Needs Review,18,Low
+106,Student_106,CSE,CSE-26,67.8,5,0,0,68.5,Pass,16,Low
+107,Student_107,CSE,CSE-26,58.4,4,1,0,74.0,Needs Review,36,Low
+108,Student_108,CSE,CSE-26,65.0,4,1,0,77.0,Needs Review,24,OK
+109,Student_109,CSE,CSE-26,55.6,3,2,0,79.0,Needs Review,42,OK
+110,Student_110,CSE,CSE-26,81.6,5,0,0,55.0,Pass,3,Low
+111,Student_111,CSE,CSE-26,59.0,4,1,0,76.5,Needs Review,33,OK
+112,Student_112,CSE,CSE-26,57.4,3,2,0,63.5,Needs Review,38,Low
+113,Student_113,CSE,CSE-26,76.4,5,0,0,69.5,Pass,5,Low
+114,Student_114,CSE,CSE-26,57.0,4,1,0,89.0,Needs Review,39,OK
+115,Student_115,CSE,CSE-26,59.0,3,2,0,79.5,Needs Review,33,OK
+116,Student_116,CSE,CSE-26,59.0,5,0,0,60.5,Pass,33,Low
+117,Student_117,CSE,CSE-26,70.2,4,1,0,75.0,Needs Review,11,OK
+118,Student_118,CSE,CSE-26,65.8,4,1,0,83.0,Needs Review,22,OK
+119,Student_119,CSE,CSE-26,75.8,5,0,0,80.5,Pass,7,OK
+120,Student_120,CSE,CSE-26,54.6,4,1,0,75.0,Needs Review,44,OK
+121,Student_121,CSE,CSE-26,64.8,4,1,0,73.0,Needs Review,25,Low
+122,Student_122,CSE,CSE-26,76.2,5,0,0,78.5,Pass,6,OK
+123,Student_123,CSE,CSE-26,63.8,5,0,0,79.5,Pass,29,OK
+124,Student_124,CSE,CSE-26,41.2,2,3,0,70.5,Needs Review,50,Low
+125,Student_125,CSE,CSE-26,71.2,5,0,0,76.5,Pass,9,OK
+126,Student_126,CSE,CSE-26,64.4,4,1,0,71.5,Needs Review,27,Low
+127,Student_127,CSE,CSE-26,63.4,4,1,0,71.5,Needs Review,30,Low
+128,Student_128,CSE,CSE-26,50.8,4,1,0,70.5,Needs Review,47,Low
+129,Student_129,CSE,CSE-26,68.4,5,0,0,76.0,Pass,14,OK
+130,Student_130,CSE,CSE-26,54.8,3,2,0,66.5,Needs Review,43,Low
+131,Student_131,CSE,CSE-26,67.0,5,0,0,86.0,Pass,17,OK
+132,Student_132,CSE,CSE-26,64.6,4,1,0,70.5,Needs Review,26,Low
+133,Student_133,CSE,CSE-26,68.4,5,0,0,57.0,Pass,14,Low
+134,Student_134,CSE,CSE-26,49.6,3,2,0,76.0,Needs Review,48,OK
+135,Student_135,CSE,CSE-26,60.6,3,2,0,84.5,Needs Review,32,OK
+136,Student_136,CSE,CSE-26,66.4,4,1,0,76.5,Needs Review,20,OK
+137,Student_137,CSE,CSE-26,66.6,4,1,0,72.0,Needs Review,18,Low
+138,Student_138,CSE,CSE-26,47.6,4,1,0,70.5,Needs Review,49,Low
+139,Student_139,CSE,CSE-26,73.6,5,0,0,74.0,Pass,8,Low
+140,Student_140,CSE,CSE-26,52.6,3,2,0,77.5,Needs Review,45,OK
+141,Student_141,CSE,CSE-26,69.0,5,0,0,80.5,Pass,13,OK
+142,Student_142,CSE,CSE-26,71.0,5,0,0,73.0,Pass,10,Low
+143,Student_143,CSE,CSE-26,69.4,5,0,0,70.0,Pass,12,Low
+144,Student_144,CSE,CSE-26,51.8,3,2,0,78.5,Needs Review,46,OK
+145,Student_145,CSE,CSE-26,58.0,4,1,0,81.0,Needs Review,37,OK
+146,Student_146,CSE,CSE-26,61.4,4,1,0,74.0,Needs Review,31,Low
+147,Student_147,CSE,CSE-26,64.0,4,1,0,76.5,Needs Review,28,OK
+148,Student_148,CSE,CSE-26,66.2,5,0,0,75.0,Pass,21,OK
+149,Student_149,CSE,CSE-26,56.4,3,2,0,85.0,Needs Review,40,OK
+150,Student_150,CSE,CSE-26,56.2,3,2,0,72.0,Needs Review,41,Low

@@ -1,0 +1,16 @@
+{
+  "name": "Student Performance - Navy & Teal",
+  "dataColors": [
+    "#168BDB",
+    "#20A99A",
+    "#6C63B5",
+    "#F2B84B",
+    "#E76F9A",
+    "#355C9A",
+    "#E07A5F",
+    "#7A8793"
+  ],
+  "background": "#F1F5F9",
+  "foreground": "#142B4A",
+  "tableAccent": "#168BDB"
+}
